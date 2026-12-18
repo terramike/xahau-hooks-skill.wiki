@@ -1,0 +1,1 @@
+This wiki mirrors the Xahau documentation. Full content is being added via git — start at the book: https://terramike369.gitbook.io/xahau-hooks
